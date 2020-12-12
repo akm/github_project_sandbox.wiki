@@ -28,3 +28,10 @@ https://github.com/akm/github_project_sandbox/wiki/依存するPRのマージ �
 
 <img width="651" alt="スクリーンショット 2020-12-12 21 24 56 午後" src="https://user-images.githubusercontent.com/18912/101983799-8e141400-3cc0-11eb-98d4-bc1aa7d83334.png">
 
+このような場合、マージされたブランチ (ここでは `features/capitalize_messages` ) から main へのPRを作りたいところだが、すでにこのブランチに対してPRは作られてるので、作ることはできません。ですので、
+
+1. 更にブランチを派生させ、mainにマージさせるPRを作る
+1. 手動でmainにマージしてしまう
+
+後者はあまり濫用したくないので、前者で行うのが妥当な気がします。
+
