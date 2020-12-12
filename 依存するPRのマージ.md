@@ -3,8 +3,8 @@ PR Aに依存するPR Bのマージ先をPR Aのブランチに指定してお�
 
 ## マージ前
 
-<img width="480px" alt="スクリーンショット 2020-12-12 20 34 25 午後" src="https://user-images.githubusercontent.com/18912/101982891-68840c00-3cba-11eb-8dc9-fd72313955bd.png">
-<img width="480px" alt="スクリーンショット 2020-12-12 20 34 27 午後" src="https://user-images.githubusercontent.com/18912/101982894-6de15680-3cba-11eb-9bd5-db54f2eca6be.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 34 25 午後" src="https://user-images.githubusercontent.com/18912/101982891-68840c00-3cba-11eb-8dc9-fd72313955bd.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 34 27 午後" src="https://user-images.githubusercontent.com/18912/101982894-6de15680-3cba-11eb-9bd5-db54f2eca6be.png">
 
 ## 先行PRのマージ後
 
