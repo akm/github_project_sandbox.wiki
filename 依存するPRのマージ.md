@@ -20,6 +20,8 @@ PR Aに依存するPR Bのマージ先をPR Aのブランチに指定してお�
 
 <img width="400px" alt="スクリーンショット 2020-12-12 20 38 06 午後" src="https://user-images.githubusercontent.com/18912/101982903-79cd1880-3cba-11eb-98f3-6da96d814011.png">
 
+差分に含まれるコミットの数が 1 になっているのが重要!
+
 ## マージ後のブランチの構造
 
 <img width="480px" alt="スクリーンショット 2020-12-12 20 37 31 午後" src="https://user-images.githubusercontent.com/18912/101982901-776abe80-3cba-11eb-8f5e-fe16fae7f1b6.png">
