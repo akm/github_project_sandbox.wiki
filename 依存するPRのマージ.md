@@ -17,6 +17,8 @@ PR Aに依存するPR Bのマージ先をPR Aのブランチに指定してお�
 <img width="400px" alt="スクリーンショット 2020-12-12 20 34 59 午後" src="https://user-images.githubusercontent.com/18912/101982899-75086480-3cba-11eb-9a35-1bd1b5589eaf.png">
 <img width="400px" alt="スクリーンショット 2020-12-12 20 35 08 午後" src="https://user-images.githubusercontent.com/18912/101982900-75a0fb00-3cba-11eb-89aa-dd293481fad8.png">
 
+削除師忘れちゃった場合は https://github.com/akm/github_project_sandbox/wiki/依存するPRのマージで先行PRのブランチの削除を忘れちゃった場合 を参照してください。
+
 ## 後続PRのマージ後
 
 <img width="400px" alt="スクリーンショット 2020-12-12 20 38 06 午後" src="https://user-images.githubusercontent.com/18912/101982903-79cd1880-3cba-11eb-98f3-6da96d814011.png">
