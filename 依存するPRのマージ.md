@@ -8,17 +8,17 @@ PR Aに依存するPR Bのマージ先をPR Aのブランチに指定してお�
 
 ## 先行PRのマージ後
 
-<img width="480px" alt="スクリーンショット 2020-12-12 20 34 39 午後" src="https://user-images.githubusercontent.com/18912/101982895-6f128380-3cba-11eb-945d-c254d0175969.png">
-<img width="480px" alt="スクリーンショット 2020-12-12 20 34 42 午後" src="https://user-images.githubusercontent.com/18912/101982896-7043b080-3cba-11eb-9c88-cd91e16d286a.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 34 39 午後" src="https://user-images.githubusercontent.com/18912/101982895-6f128380-3cba-11eb-945d-c254d0175969.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 34 42 午後" src="https://user-images.githubusercontent.com/18912/101982896-7043b080-3cba-11eb-9c88-cd91e16d286a.png">
 
 ## 先行PRのブランチ削除後
 
-<img width="480px" alt="スクリーンショット 2020-12-12 20 34 59 午後" src="https://user-images.githubusercontent.com/18912/101982899-75086480-3cba-11eb-9a35-1bd1b5589eaf.png">
-<img width="480px" alt="スクリーンショット 2020-12-12 20 35 08 午後" src="https://user-images.githubusercontent.com/18912/101982900-75a0fb00-3cba-11eb-89aa-dd293481fad8.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 34 59 午後" src="https://user-images.githubusercontent.com/18912/101982899-75086480-3cba-11eb-9a35-1bd1b5589eaf.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 35 08 午後" src="https://user-images.githubusercontent.com/18912/101982900-75a0fb00-3cba-11eb-89aa-dd293481fad8.png">
 
 ## 後続PRのマージ後
 
-<img width="480px" alt="スクリーンショット 2020-12-12 20 38 06 午後" src="https://user-images.githubusercontent.com/18912/101982903-79cd1880-3cba-11eb-98f3-6da96d814011.png">
+<img width="400px" alt="スクリーンショット 2020-12-12 20 38 06 午後" src="https://user-images.githubusercontent.com/18912/101982903-79cd1880-3cba-11eb-98f3-6da96d814011.png">
 
 ## マージ後のブランチの構造
 
