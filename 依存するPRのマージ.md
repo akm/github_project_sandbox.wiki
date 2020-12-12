@@ -1,7 +1,7 @@
 PR Aに依存するPR Bのマージ先をPR Aのブランチに指定しておき、先にPR Aをマージ、そのブランチを削除すると、PR Bのマージ先が自動的にmainに切り替わります。
 そのようにマージされたPR Bにの差分にはPR Aのコミットは含まれません。
 
-削除を忘れちゃった場合は https://github.com/akm/github_project_sandbox/wiki/依存するPRのマージで先行PRのブランチの削除を忘れちゃった場合 を参照してください。
+削除を忘れちゃった場合は https://github.com/akm/github_project_sandbox/wiki/依存するPRのマージで先行PRのブランチの削除を忘れちゃった場合 にあるような状態になってしまいます。面倒なので https://docs.github.com/ja/free-pro-team@latest/github/administering-a-repository/managing-the-automatic-deletion-of-branches にあるように `ブランチの自動的削除` を設定した方が良さそうです。
 
 
 ## マージ前
