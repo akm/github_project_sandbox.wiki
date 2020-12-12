@@ -25,4 +25,4 @@ PR Aに依存するPR Bのマージ先をPR Aのブランチに指定してお�
 
 ## マージ後のブランチの構造
 
-<img width="480px" alt="スクリーンショット 2020-12-12 20 37 31 午後" src="https://user-images.githubusercontent.com/18912/101982901-776abe80-3cba-11eb-8f5e-fe16fae7f1b6.png">
+<img width="598" alt="スクリーンショット 2020-12-12 21 26 44 午後" src="https://user-images.githubusercontent.com/18912/101983835-c4ea2a00-3cc0-11eb-9811-714dc3b0c9bd.png">
