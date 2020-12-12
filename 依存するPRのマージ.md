@@ -5,6 +5,7 @@
 
 削除を忘れちゃった場合は https://github.com/akm/github_project_sandbox/wiki/依存するPRのマージで先行PRのブランチの削除を忘れちゃった場合 にあるような状態になってしまいます。そうなると面倒なので[ブランチの自動的削除](https://docs.github.com/ja/free-pro-team@latest/github/administering-a-repository/managing-the-automatic-deletion-of-branches) を設定した方が良さそうです。
 
+以下、実際に実行してみた記録です。
 
 ## マージ前
 
